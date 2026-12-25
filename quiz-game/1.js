@@ -1,3 +1,4 @@
+// comment to master branch
 "use strict";
 const readline = require('readline-sync');
 // map()
