@@ -1,4 +1,4 @@
-// comment to master branch
+// change comment to master and branch
 "use strict";
 const readline = require('readline-sync');
 // map()
