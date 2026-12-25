@@ -1,6 +1,6 @@
 // change comment to master and main branch
 "use strict";
-const cobain = "2";
+const cobain = "4";
 const readline = require('readline-sync');
 // map()
 // find()
