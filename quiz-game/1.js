@@ -2,6 +2,7 @@
 "use strict";
 const cobain = "4";
 const cobain_b = "4";
+const cobain_c = "4";
 const readline = require('readline-sync');
 // map()
 // find()
